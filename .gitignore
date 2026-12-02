@@ -1,0 +1,10 @@
+# object files made by nasm/gcc
+*.o
+# executables (leading / = only in the repo root, so src/*.asm is NOT ignored)
+/task1
+/task1_2
+/task2_welcome
+/task2_array_sum
+/task2_range_sum
+src/task1
+src/task1_2
